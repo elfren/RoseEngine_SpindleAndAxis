@@ -4511,9 +4511,9 @@ endLoop:
 		}
 		case ID_AXIS_4:
 		{
-			SerialPrint("pageMulti.bt1404.val=0"); // 0 = disabled
+			SerialPrint("pageMulti.bt1304.val=0"); // 0 = disabled
 			SerialPrint("\xFF\xFF\xFF");
-			SerialPrint("pageMulti.bt1404.txt="); // 0 = disabled
+			SerialPrint("pageMulti.bt1304.txt="); // 0 = disabled
 			SerialPrint("\x22");
 			SerialPrint("Disabled");
 			SerialPrint("\x22\xFF\xFF\xFF");
@@ -5883,9 +5883,9 @@ endLoop:
 			}
 			case ID_AXIS_4:
 			{
-				SerialPrint("pageMulti.bt1404.val=0"); // 0 = disabled
+				SerialPrint("pageMulti.bt1304.val=0"); // 0 = disabled
 				SerialPrint("\xFF\xFF\xFF");
-				SerialPrint("pageMulti.bt1404.txt="); // 0 = disabled
+				SerialPrint("pageMulti.bt1304.txt="); // 0 = disabled
 				SerialPrint("\x22");
 				SerialPrint("Disabled");
 				SerialPrint("\x22\xFF\xFF\xFF");
